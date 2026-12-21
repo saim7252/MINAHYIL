@@ -1,0 +1,219 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffc1dc, #d9c2ff, #ffb6d9);
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.75);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    box-shadow: 0 15px 45px rgba(120, 60, 120, 0.2);
+    animation: appear 1s ease;
+}
+
+.gift {
+    font-size: 75px;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 6vw, 45px);
+    color: #b83280;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #8b45bd;
+}
+
+h2 {
+    color: #a64d9b;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #68445f;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ed70ae, #a66be0);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(180, 80, 160, 0.3);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 10px 25px rgba(180, 80, 160, 0.4);
+}
+
+.birthday-card {
+    max-width: 700px;
+}
+
+.message {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-link {
+    color: #a64d9b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: #ed70ae;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 18px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+
+.cake-area {
+    margin: 35px auto;
+    text-align: center;
+}
+
+.cake {
+    position: relative;
+    width: 180px;
+    height: 150px;
+    margin: 30px auto;
+    animation: cakeBounce 2s infinite ease-in-out;
+}
+
+.cake-bottom {
+    position: absolute;
+    bottom: 0;
+    width: 180px;
+    height: 55px;
+    background: #e875a8;
+    border-radius: 12px 12px 20px 20px;
+    border-bottom: 7px solid #bd4f87;
+}
+
+.cake-middle {
+    position: absolute;
+    bottom: 50px;
+    left: 12px;
+    width: 156px;
+    height: 42px;
+    background: #ffb6d5;
+    border-radius: 12px;
+}
+
+.cake-top {
+    position: absolute;
+    bottom: 85px;
+    left: 12px;
+    width: 156px;
+    height: 22px;
+    background: #fff0f6;
+    border-radius: 50%;
+}
+
+.icing {
+    position: absolute;
+    bottom: 75px;
+    left: 12px;
+    width: 156px;
+    height: 20px;
+    background: #fff0f6;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.candle {
+    position: absolute;
+    bottom: 105px;
+    left: 85px;
+    width: 10px;
+    height: 38px;
+    background: repeating-linear-gradient(
+        45deg, #9c6ade, #9c6ade 5px, white 5px, white 10px
+    );
+    border-radius: 4px;
+    z-index: 3;
+}
+
+.flame {
+    position: absolute;
+    top: -23px;
+    left: -2px;
+    width: 14px;
+    height: 22px;
+    background: #ffad33;
+    border-radius: 50% 50% 50% 50%;
+    box-shadow: 0 0 18px #ffad33;
+    animation: flicker 0.5s infinite alternate;
+}
+
+@keyframes flicker {
+    from { transform: scale(1) rotate(-5deg); }
+    to { transform: scale(1.2) rotate(5deg); }
+}
+
+@keyframes cakeBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
